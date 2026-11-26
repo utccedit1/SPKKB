@@ -1,7 +1,7 @@
 {
-  "version": "1.5.76",
-  "download_url": "https://github.com/utccedit1/SPKKB/releases/download/v1.5.76/SPKKB.app.zip",
-  "release_notes": "ปรับ Webhook UTCC (agentflow) เป็นสมองหลักค่าเริ่มต้น ล็อกฟังก์ชันงานเสียง (align, sfx) ให้ใช้ Gemini เพื่อความแม่นยำ และเว้นช่องกรอก Ollama URL สำหรับ Local AI เพื่อความปลอดภัยในการแจกจ่าย",
+  "version": "1.5.77",
+  "download_url": "https://github.com/utccedit1/SPKKB/releases/download/v1.5.77/SPKKB.app.zip",
+  "release_notes": "เพิ่มระบบตรวจความพร้อมโปรเจกต์ CapCut แยกโปรเจกต์ปกติ (✅ พร้อมใช้), โปรเจกต์ที่ถูกเข้ารหัส (🔒 เข้ารหัส) และไฟล์เสีย (⚠️ ไฟล์เสีย) ในหน้าเลือกโปรเจกต์ พร้อมดักจับข้อผิดพลาด JSONDecodeError ไม่ให้ค้างหน้าโหลดซับ และคงความสามารถครบทุกฟีเจอร์ (Webhook UTCC ค่าเริ่มต้น, ล็อกงานเสียง align/sfx ใช้ Gemini, รองรับ Local AI Ollama)",
   "announcements": [
     {
       "type": "update",
@@ -9,8 +9,8 @@
       "date": "20/8/69"
     }
   ],
-  "sha256": "f0a8d770c34ab658dbcf8c15644dc44c5e12b53fb48306f9c3d9403b13931668",
-  "size": 176963889,
+  "sha256": "1fa15e65725d6be3ad68a46c3ebc2e4773cfdce301205ceb8073af38d34b88cb",
+  "size": 176391815,
   "platform": "macos",
   "architecture": "arm64"
 }
