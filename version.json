@@ -1,7 +1,7 @@
 {
-  "version": "1.5.79",
-  "download_url": "https://github.com/utccedit1/SPKKB/releases/download/v1.5.79/SPKKB.app.zip",
-  "release_notes": "เพิ่มผู้ช่วยตัดต่อในแชท (Chat-to-Edit): คุยสั่งตัดต่อคลิปตามความยาวและหัวข้อ ปรับช่วงตัดต่อเนื่อง คิด Super Text จากคำพูดจริง คิดแคปชั่นโพสต์พร้อมแฮชแท็ก ใส่ป้ายหัวข้อ ตรวจโปรเจกต์/จุดกู้คืน และแนบบรีฟ (.txt/.md/.srt) โดยทุกการเขียนลง CapCut ต้องกดยืนยันก่อนเสมอ ตั้ง Webhook UTCC เป็นค่าเริ่มต้นของแชตบอต และคงการรองรับ CapCut 10.0.0 (capcut-cli 0.39.2) ครบถ้วน",
+  "version": "1.5.80",
+  "download_url": "https://github.com/utccedit1/SPKKB/releases/download/v1.5.80/SPKKB.app.zip",
+  "release_notes": "เชื่อม Envato MCP (OAuth 2.1 + PKCE) แบบเต็มรูปแบบ: เชื่อมบัญชี Envato ผ่านเบราว์เซอร์ได้โดยไม่ต้องใช้ส่วนขยาย Chrome รองรับสลับคลังสื่อ Artlist/Envato MCP ในโหมดหาและใส่ B-roll อัตโนมัติ, ให้แชทบอทค้นหาและดาวน์โหลด B-roll/เพลงจาก Envato ได้อัตโนมัติพร้อมเลข License ID และเพิ่มปุ่มดูผลค้นจริง (MCP) + โหลดคลิปนี้ในแท็บค้นหา B-roll เดิม คงการรองรับ CapCut 10.0.0 และ Chat-to-Edit ครบถ้วน",
   "announcements": [
     {
       "type": "update",
@@ -9,8 +9,8 @@
       "date": "20/8/69"
     }
   ],
-  "sha256": "196d0ed66408dfd27dbdf8016da5af2889ad30c1b892cf71d4344b725fe00f95",
-  "size": 157136952,
+  "sha256": "be21193b10506aa84e8032236756868a3e16cd2dc1a95dcf4541d65c7a250155",
+  "size": 157177244,
   "platform": "macos",
   "architecture": "arm64"
 }
