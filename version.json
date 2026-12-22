@@ -1,7 +1,7 @@
 {
-  "version": "1.5.78",
-  "download_url": "https://github.com/utccedit1/SPKKB/releases/download/v1.5.78/SPKKB.app.zip",
-  "release_notes": "รองรับโปรเจกต์ CapCut 10.0.0: อัปเกรด capcut-cli เป็น 0.39.2 และเปิดใช้ --force-write เฉพาะสำเนาชั่วคราว (staging) โดยยังคงระบบตรวจ hash, preview, backup, mirror และ rollback เดิมครบถ้วน ทดสอบเปิดใช้งานจริงใน CapCut 10.0.0 แล้ว",
+  "version": "1.5.79",
+  "download_url": "https://github.com/utccedit1/SPKKB/releases/download/v1.5.79/SPKKB.app.zip",
+  "release_notes": "เพิ่มผู้ช่วยตัดต่อในแชท (Chat-to-Edit): คุยสั่งตัดต่อคลิปตามความยาวและหัวข้อ ปรับช่วงตัดต่อเนื่อง คิด Super Text จากคำพูดจริง คิดแคปชั่นโพสต์พร้อมแฮชแท็ก ใส่ป้ายหัวข้อ ตรวจโปรเจกต์/จุดกู้คืน และแนบบรีฟ (.txt/.md/.srt) โดยทุกการเขียนลง CapCut ต้องกดยืนยันก่อนเสมอ ตั้ง Webhook UTCC เป็นค่าเริ่มต้นของแชตบอต และคงการรองรับ CapCut 10.0.0 (capcut-cli 0.39.2) ครบถ้วน",
   "announcements": [
     {
       "type": "update",
@@ -9,8 +9,8 @@
       "date": "20/8/69"
     }
   ],
-  "sha256": "0c4b1edf0d630424ef349a7df87f356654a9a2e8a3aa9739b76582fba5da7975",
-  "size": 157111990,
+  "sha256": "196d0ed66408dfd27dbdf8016da5af2889ad30c1b892cf71d4344b725fe00f95",
+  "size": 157136952,
   "platform": "macos",
   "architecture": "arm64"
 }
